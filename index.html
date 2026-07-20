@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmokeyIT - Enterprise Solutions & Cloud Consulting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); color: #f8fafc; }
+        .btn-blue { background-color: #2563eb; color: white; padding: 0.75rem 1.5rem; border-radius: 9999px; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3); }
+        .btn-blue:hover { background-color: #3b82f6; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4); }
+        .navbar { background-color: rgba(15, 23, 42, 0.85); backdrop-filter: blur(8px); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+    <!-- Navigation Bar -->
+    <nav class="navbar p-4 border-b border-slate-800 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-wide text-white">Smokey<span class="text-blue-500">IT</span></a>
+            <div class="space-x-4 md:space-x-6 text-sm md:text-base">
+                <a href="index.html" class="text-blue-400 font-semibold">Home</a>
+                <a href="about.html" class="text-slate-300 hover:text-blue-400 transition-colors duration-200">About Us</a>
+                <a href="pricing.html" class="text-slate-300 hover:text-blue-400 transition-colors duration-200">Pricing</a>
+                <a href="contact.html" class="text-slate-300 hover:text-blue-400 transition-colors duration-200">Contact</a>
+                <a href="https://smokeymail.com" class="text-slate-300 hover:text-green-400 transition-colors duration-200">SmokeyMail ↗</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <span class="text-xs md:text-sm font-semibold text-blue-400 bg-blue-950/80 border border-blue-800/60 px-4 py-1.5 rounded-full uppercase tracking-wider">
+                Authorized Business IT & Software Consulting
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mt-6 mb-6 text-white leading-tight">
+                Streamlined Cloud Deployments & Managed Business IT
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-8">
+                We design, deploy, and support enterprise cloud infrastructure, CRM systems, and business tools built for efficiency and data privacy.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="pricing.html" class="btn-blue text-base font-semibold">Explore Solutions</a>
+                <a href="contact.html" class="px-6 py-3 border border-slate-700 rounded-full font-semibold text-slate-300 hover:bg-slate-800 transition">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Key Features / Value Prop -->
+    <section class="py-12 mx-4 md:mx-auto max-w-6xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/90 p-8 rounded-2xl border border-slate-800">
+                <div class="w-12 h-12 bg-blue-900/50 text-blue-400 rounded-xl flex items-center justify-center font-bold text-xl mb-4">01</div>
+                <h3 class="text-xl font-bold text-white mb-2">Cloud Infrastructure</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">End-to-end setups and seamless migrations to secure cloud ecosystems built to scale with your team.</p>
+            </div>
+            <div class="bg-slate-900/90 p-8 rounded-2xl border border-slate-800">
+                <div class="w-12 h-12 bg-blue-900/50 text-blue-400 rounded-xl flex items-center justify-center font-bold text-xl mb-4">02</div>
+                <h3 class="text-xl font-bold text-white mb-2">CRM & Automation</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Custom sales pipelines, automated customer workflows, and operational integrations designed to eliminate busywork.</p>
+            </div>
+            <div class="bg-slate-900/90 p-8 rounded-2xl border border-slate-800">
+                <div class="w-12 h-12 bg-blue-900/50 text-blue-400 rounded-xl flex items-center justify-center font-bold text-xl mb-4">03</div>
+                <h3 class="text-xl font-bold text-white mb-2">Hands-on Support</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Direct expert support, authentication enforcement (DNS, SPF, DKIM, DMARC), and proactive system administration.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800/80 mt-auto">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2026 SmokeyIT. All rights reserved.</p>
+            <p class="text-xs text-slate-500 mt-2">SmokeyIT is operated under Smokey Enterprises, LLC.</p>
+        </div>
+    </footer>
+</body>
+</html>
